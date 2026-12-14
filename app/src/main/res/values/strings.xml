@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">coroutines</string>
+    <string name="photo_content_description">사진 %1$d번: %2$s</string>
+</resources>
